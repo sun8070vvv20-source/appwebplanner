@@ -1,3 +1,5 @@
 .env*
 .gitignore
 .vercel
+_bak_*/
+_작업/
